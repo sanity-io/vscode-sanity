@@ -41,13 +41,13 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           cache: pnpm
-          node-version: 26.13.1
+          node-version: 26.15.1
       - run: pnpm install --frozen-lockfile
       - run: pnpm run lint
       - run: pnpm run typecheck
       - name: Create Release Pull Request or Publish to the registries
         id: changesets
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           github-token: ${{ steps.app-token.outputs.token }}
           version-script: pnpm run changeset:version
