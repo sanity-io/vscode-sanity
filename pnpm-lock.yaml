@@ -238,7 +238,7 @@ importers:
         specifier: ^0.3.0
         version: 0.3.0(oxlint@1.98.0)(tsrs@7.1.0)
       '@sanity-labs/groq-content-mapper':
-        specifier: ^0.8.0
+        specifier: ^0.8.1
         version: 0.8.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/groq-lsp':
         specifier: ^1.4.7
