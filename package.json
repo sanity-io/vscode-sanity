@@ -265,7 +265,7 @@
     "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
     "tsdown": "^0.23.7",
-    "tsrs": "0.25.0-ts7.1.0-beta",
+    "tsrs": "7.1.0",
     "typescript": "^7.0.2",
     "typescript-7": "npm:typescript@7.1.0-beta",
     "vscode-languageserver": "^11.0.1",
