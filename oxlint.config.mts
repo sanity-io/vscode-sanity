@@ -4,6 +4,8 @@ import {defineConfig} from 'oxlint'
 export default defineConfig({
   extends: [cloudflare],
   env: cloudflare.env,
+  // `pnpm run typecheck` runs the compiler over tsconfig.json, which tsdown.config.mts is outside of.
+  options: {...cloudflare.options, typeCheck: false},
   ignorePatterns: [...cloudflare.ignorePatterns, 'dist', 'out', '.vscode-test', 'fixtures'],
   overrides: [
     {

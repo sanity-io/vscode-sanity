@@ -189,7 +189,7 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1
       '@sanity/client':
-        specifier: ^8.17.0
+        specifier: ^8.18.0
         version: 8.18.0
       '@sanity/textmate-groq':
         specifier: ^1.1.2
@@ -198,10 +198,10 @@ importers:
         specifier: ^13.0.0
         version: 13.0.0
       get-tsconfig:
-        specifier: ^4.14.3
+        specifier: ^4.14.8
         version: 4.14.8
       groq-js:
-        specifier: ^2.0.3
+        specifier: ^2.0.4
         version: 2.0.4
       line-number:
         specifier: ^0.1.0
@@ -232,14 +232,14 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
       '@changesets/cli':
-        specifier: ^3.0.3
+        specifier: ^3.2.0
         version: 3.2.0
       '@cloudflare/oxlint-config':
-        specifier: ^0.2.0
-        version: 0.2.0(oxlint@1.98.0)(tsrs@7.1.0)
+        specifier: ^0.3.0
+        version: 0.3.0(oxlint@1.98.0)(tsrs@7.1.0)
       '@sanity-labs/groq-content-mapper':
-        specifier: ^0.7.6
-        version: 0.7.16(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
+        specifier: ^0.8.0
+        version: 0.8.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/groq-lsp':
         specifier: ^1.4.7
         version: 1.4.7(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
@@ -250,10 +250,10 @@ importers:
         specifier: ^10.0.10
         version: 10.0.10
       '@types/node':
-        specifier: ^26.6.10
+        specifier: ^26.6.12
         version: 26.6.12
       '@types/react':
-        specifier: ^19.3.3
+        specifier: ^19.3.4
         version: 19.3.4
       '@types/react-dom':
         specifier: ^19.3.0
@@ -271,16 +271,16 @@ importers:
         specifier: ^12.0.3
         version: 12.0.3
       ovsx:
-        specifier: ^1.4.0
+        specifier: ^1.5.0
         version: 1.5.0(@types/node@26.6.12)(supports-color@8.1.1)
       oxlint:
-        specifier: ^1.95.0
+        specifier: ^1.98.0
         version: 1.98.0
       prettier:
-        specifier: ^3.10.1
+        specifier: ^3.10.3
         version: 3.10.3
       tsdown:
-        specifier: ^0.23.7
+        specifier: ^0.23.11
         version: 0.23.11(tsrs@7.1.0)(typescript@7.1.2)
       tsrs:
         specifier: 7.1.0
@@ -292,10 +292,10 @@ importers:
         specifier: npm:typescript@7.1.0-beta
         version: typescript@7.1.0-beta
       vscode-languageserver:
-        specifier: ^11.0.1
+        specifier: ^11.0.2
         version: 11.0.2
       vscode-languageserver-protocol:
-        specifier: ^3.18.6
+        specifier: ^3.18.7
         version: 3.18.7
       vscode-languageserver-textdocument:
         specifier: ^1.0.16
@@ -1009,8 +1009,8 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@cloudflare/oxlint-config@0.2.0':
-    resolution: {integrity: sha512-HENc8yIzCuIPvUyQbX47UKv2kgA26iZt1XRsrlQXayJG6cWmBNlnHXfPy7oNCghqWpTBcbFRdGwsHd1Ahe3zhw==}
+  '@cloudflare/oxlint-config@0.3.0':
+    resolution: {integrity: sha512-Lvfa85b0LU0RSGxsQRBKRJT4OKsYbpyrvbDjebBRlEzZHzm6BlOnCYplUD9Pj9baA10XhKbrzFCkdJaFK8E3Ww==}
     engines: {node: ^22.18.0 || >=24.0.0}
     peerDependencies:
       oxlint: ^1.94.0
@@ -1278,8 +1278,8 @@ packages:
       eslint:
         optional: true
 
-  '@nkzw/oxlint-config@4.1.0':
-    resolution: {integrity: sha512-uFJxSqD8LPGe+uYVh+EC9BwndUGr3h7+aHQhKcdUANNSV4c1vvRoOqqHUTlML5RnHtvABtapW1ZyY4gkz6sKOA==}
+  '@nkzw/oxlint-config@4.2.1':
+    resolution: {integrity: sha512-I3AV7Bq8Ix4VoOj/u4BdBQOVcpEaKQe/jl/8djZXG5KYLG6/P9/eSQADKinj5NyAL6Eo9DRvU7frJi8jx47t6w==}
     peerDependencies:
       eslint-plugin-perfectionist: ^5.14.0
       oxlint: '>=1.94.0'
@@ -1629,8 +1629,8 @@ packages:
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
-  '@sanity-labs/groq-content-mapper@0.7.16':
-    resolution: {integrity: sha512-m4k7NkKqk7DRMSm9oPovR/9vwlsVgcRtUa6LTI9F8BcjjLTUeAOCLIcLgk7fyK5u4r48OkTv9AF76AWAkHzc4w==}
+  '@sanity-labs/groq-content-mapper@0.8.1':
+    resolution: {integrity: sha512-HUB4oQGzTPWb1wEvl+BVrU9CRcCaslOuhB6B9KFenaSs4yiijgkwTjSJy+YSYEMXMfCa96sKDmhW3OLic7XXFA==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@sanity-labs/groq-lint@1.4.1':
@@ -4463,9 +4463,9 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
-  '@cloudflare/oxlint-config@0.2.0(oxlint@1.98.0)(tsrs@7.1.0)':
+  '@cloudflare/oxlint-config@0.3.0(oxlint@1.98.0)(tsrs@7.1.0)':
     dependencies:
-      '@nkzw/oxlint-config': 4.1.0(oxlint@1.98.0)(tsrs@7.1.0)
+      '@nkzw/oxlint-config': 4.2.1(oxlint@1.98.0)(tsrs@7.1.0)
     optionalDependencies:
       oxlint: 1.98.0
       tsrs: 7.1.0
@@ -4690,7 +4690,7 @@ snapshots:
 
   '@nkzw/eslint-plugin@3.0.0': {}
 
-  '@nkzw/oxlint-config@4.1.0(oxlint@1.98.0)(tsrs@7.1.0)':
+  '@nkzw/oxlint-config@4.2.1(oxlint@1.98.0)(tsrs@7.1.0)':
     dependencies:
       '@nkzw/eslint-plugin': 3.0.0
       eslint-plugin-no-only-tests: 3.4.0
@@ -4884,7 +4884,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@sanity-labs/groq-content-mapper@0.7.16(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
+  '@sanity-labs/groq-content-mapper@0.8.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       '@babel/generator': 8.1.9
       '@babel/types': 8.1.8
