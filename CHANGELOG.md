@@ -1,5 +1,13 @@
 # vscode-sanity
 
+## 0.10.7
+
+### Patch Changes
+
+- [#136](https://github.com/sanity-io/vscode-sanity/pull/136) [`771cfef`](https://github.com/sanity-io/vscode-sanity/commit/771cfef325a8779deceb280e6520c533ae081a65) Thanks [@renovate](https://github.com/apps/renovate)! - Updates the dependencies bundled into the extension. GROQ hovers and query parameter suggestions use `groq-js` 2.0.4, which matches `path()` globs by whole segments. The language server moves to `vscode-languageserver` 11.0.2, with `vscode-languageserver-protocol` 3.18.7 and `vscode-jsonrpc` 10.0.2. Execute GROQ query uses `@sanity/client` 8.18.0, and `tsconfig.json` lookups use `get-tsconfig` 4.14.8. There are no intended changes to hovers, diagnostics or formatting.
+
+- [#139](https://github.com/sanity-io/vscode-sanity/pull/139) [`9700a2e`](https://github.com/sanity-io/vscode-sanity/commit/9700a2ec582de513040cad02158934ac9e24dbda) Thanks [@renovate](https://github.com/apps/renovate)! - Updates the language client bundled into the extension from `vscode-languageclient` 11.0.1 to 12.0.0, which brings `minimatch` 11.0.19 into the bundle. There are no intended changes to hovers, diagnostics or formatting.
+
 ## 0.10.6
 
 ### Patch Changes
