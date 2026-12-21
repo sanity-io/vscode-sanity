@@ -243,7 +243,7 @@
     "react-dom": "^19.3.1",
     "react-jason": "^1.1.2",
     "sucrase": "^3.35.1",
-    "vscode-languageclient": "^11.0.1",
+    "vscode-languageclient": "^12.0.0",
     "xdg-basedir": "^4.0.0"
   },
   "devDependencies": {
