@@ -3,7 +3,7 @@ import path from 'node:path'
 import os from 'node:os'
 import {promises as fs} from 'node:fs'
 import osenv from 'osenv'
-import xdgBasedir from 'xdg-basedir'
+import {xdgConfig} from 'xdg-basedir'
 
 export interface Config {
   api: {
@@ -69,6 +69,6 @@ function parseJson(content: string): ParsedJson | false {
 
 function getGlobalConfigLocation() {
   const user = (osenv.user() || 'user').replaceAll('\\', '')
-  const configDir = xdgBasedir.config || path.join(os.tmpdir(), user, '.config')
+  const configDir = xdgConfig || path.join(os.tmpdir(), user, '.config')
   return path.join(configDir, 'sanity', 'config.json')
 }
