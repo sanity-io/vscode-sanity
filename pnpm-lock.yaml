@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@sanity-labs/groq-wasm':
         specifier: ^1.3.1
-        version: 1.3.1
+        version: 1.3.2
       '@sanity/client':
         specifier: ^8.18.0
         version: 8.18.0
@@ -242,7 +242,7 @@ importers:
         version: 0.8.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/groq-lsp':
         specifier: ^1.4.7
-        version: 1.4.7(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
+        version: 1.4.8(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/lint-core':
         specifier: ^1.0.5
         version: 1.0.5
@@ -1636,18 +1636,18 @@ packages:
     resolution: {integrity: sha512-HUB4oQGzTPWb1wEvl+BVrU9CRcCaslOuhB6B9KFenaSs4yiijgkwTjSJy+YSYEMXMfCa96sKDmhW3OLic7XXFA==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@sanity-labs/groq-lint@1.4.1':
-    resolution: {integrity: sha512-z3BVONMCiK0dOh9ozy28nmtBU1q3V9JJL3NEQGpgv+AHpvaDtHBXjfxRJe8PNbF3PV0ALlDHvfu0DcrX8VqIyg==}
+  '@sanity-labs/groq-lint@1.4.2':
+    resolution: {integrity: sha512-CEscTxaGjZ7e6Quh1CVksg2AG9SlpDl/5aarb17gWH7SU6wzus+xXPdmiQndcBMyqFYB1qjU+Dwx7TAx/kIKsA==}
     engines: {node: '>=22.3.0'}
     hasBin: true
 
-  '@sanity-labs/groq-lsp@1.4.7':
-    resolution: {integrity: sha512-Dy7oVVilqH50oNKqQaqlowmJACU5GU/RgSIHCpsIu3Co0j69hgCQ/wNlsLWdmkT4LOdG3OA+TSmUP/J4KxqzlA==}
+  '@sanity-labs/groq-lsp@1.4.8':
+    resolution: {integrity: sha512-UsNr1fS5BBloOFmmy8JuNynE1qvNeSa5DYJU8CcD4RV4UxOY4MmijKAj2Ybugh8tXC1bf0x+XoAcfRedIMTvTA==}
     engines: {node: '>=22.3.0'}
     hasBin: true
 
-  '@sanity-labs/groq-wasm@1.3.1':
-    resolution: {integrity: sha512-yBE7DwpsX/dFtCRU1xRbPd65miEEfODzrXoVS1QeXX3Z1k87cUDFWfKwYf6BbAeuBESOjyPcGmiAH2Ognw6ZvQ==}
+  '@sanity-labs/groq-wasm@1.3.2':
+    resolution: {integrity: sha512-5x1hX+yGE4hymzE2VKjgnDxqdi8p/5Y/TWG5WM77zlFApvxXo/8RrPm1hMaVMOr94NgxtYo5epOxABMp016g1A==}
     engines: {node: '>=22.3.0'}
 
   '@sanity-labs/lint-core@1.0.5':
@@ -2179,8 +2179,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.45:
-    resolution: {integrity: sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2206,8 +2206,8 @@ packages:
   browser-stdout@1.3.1:
     resolution: {integrity: sha512-qhAVI1+Av2X7qelOfAIYwXONood6XlZE/fXaBSmW/T5SzLAmCgzi+eiWE7fUvbHaeNBQH13UftjpXxsfLkMpgw==}
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -2766,8 +2766,8 @@ packages:
     resolution: {integrity: sha512-i24m8rpwhmPIS4zscNzK6MSEhk0DUWa/8iYQWxhffV8jkI4Phvs3F+quL5xvS0gdQR0FyTCMMH33Y78dDTzzIw==}
     engines: {node: '>=18'}
 
-  lru-cache@11.6.3:
-    resolution: {integrity: sha512-bRx0MIfLd1NVOLmgnbTRw81pAj6UkXquFg2M3n6e2f8Bsw2C3Woh0gNMIgYdeZ8pbiPCEGAMBC1iy1FOjVLosg==}
+  lru-cache@11.6.4:
+    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -2815,8 +2815,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.19:
-    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
+  minimatch@11.0.20:
+    resolution: {integrity: sha512-X7fy4MvfXcAfczUoo+PJm3HGgJQW6AeDXTjrfTSj3CQe7kWrSP34FataWix0jI5+nyhWFoLtnP9nuyKWjpOqhw==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -3049,8 +3049,8 @@ packages:
     resolution: {integrity: sha512-OP1rehDc1Ax1syIKcdPhl7ghmqwDIQ3TD8sTgE6ukKG+K1Z2Nj4twtKQmVwNiqjaLrk9rQTNSoK1iMSssxJ9CA==}
     hasBin: true
 
-  reselect@5.3.0:
-    resolution: {integrity: sha512-XGoLeRAVzUTcJ1qkxPQhDJyIZ5d6zzZD9nT7AEZOaaU9UbWclhycElmhO+VD5bFeLuzhPBaOV2oXC8uG35ZSpg==}
+  reselect@5.4.0:
+    resolution: {integrity: sha512-ctMQkknXkJENJBshtyFPQ649/icfW2AwdPI5yKPUaRXeCgjm0a+TSfVv+KCin5BrvMp6j58VCnfU4gDXiFEQEQ==}
 
   resolve-pkg-maps@1.0.0:
     resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
@@ -3620,7 +3620,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.17
       '@babel/helper-validator-option': 7.29.17
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       lru-cache: 5.1.1
       semver: 6.3.2
 
@@ -4901,9 +4901,9 @@ snapshots:
       - supports-color
       - typescript
 
-  '@sanity-labs/groq-lint@1.4.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
+  '@sanity-labs/groq-lint@1.4.2(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@sanity-labs/groq-wasm': 1.3.1
+      '@sanity-labs/groq-wasm': 1.3.2
       '@sanity-labs/lint-core': 1.0.5
       '@sanity/codegen': 8.3.6(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       groq-js: 2.0.4
@@ -4914,10 +4914,10 @@ snapshots:
       - typescript
       - vitest
 
-  '@sanity-labs/groq-lsp@1.4.7(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
+  '@sanity-labs/groq-lsp@1.4.8(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@sanity-labs/groq-lint': 1.4.1(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
-      '@sanity-labs/groq-wasm': 1.3.1
+      '@sanity-labs/groq-lint': 1.4.2(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
+      '@sanity-labs/groq-wasm': 1.3.2
       '@sanity-labs/lint-core': 1.0.5
       get-tsconfig: 4.14.8
       groq-js: 2.0.4
@@ -4932,7 +4932,7 @@ snapshots:
       - typescript
       - vitest
 
-  '@sanity-labs/groq-wasm@1.3.1': {}
+  '@sanity-labs/groq-wasm@1.3.2': {}
 
   '@sanity-labs/lint-core@1.0.5':
     dependencies:
@@ -4967,7 +4967,7 @@ snapshots:
       lodash-es: 4.18.1
       obug: 3.0.0
       prettier: 3.10.3
-      reselect: 5.3.0
+      reselect: 5.4.0
       tsconfig-paths: 4.2.0
       valibot: 1.6.0(typescript@7.1.2)
     transitivePeerDependencies:
@@ -5332,7 +5332,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.45: {}
+  baseline-browser-mapping@2.11.46: {}
 
   binary-extensions@2.3.0: {}
 
@@ -5352,13 +5352,13 @@ snapshots:
 
   browser-stdout@1.3.1: {}
 
-  browserslist@4.29.6:
+  browserslist@4.30.0:
     dependencies:
-      baseline-browser-mapping: 2.11.45
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.513
       node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
   buffer-crc32@0.2.13: {}
 
@@ -5440,7 +5440,7 @@ snapshots:
 
   core-js-compat@3.52.0:
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
 
   core-util-is@1.0.3: {}
 
@@ -5851,7 +5851,7 @@ snapshots:
       chalk: 5.6.2
       is-unicode-supported: 1.3.0
 
-  lru-cache@11.6.3: {}
+  lru-cache@11.6.4: {}
 
   lru-cache@5.1.1:
     dependencies:
@@ -5887,7 +5887,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.6
 
-  minimatch@11.0.19:
+  minimatch@11.0.20:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.9
       brace-expansion: 5.1.6
@@ -6034,7 +6034,7 @@ snapshots:
 
   path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.6.3
+      lru-cache: 11.6.4
       minipass: 7.1.3
 
   path-type@4.0.0: {}
@@ -6128,7 +6128,7 @@ snapshots:
     dependencies:
       jsesc: 3.1.0
 
-  reselect@5.3.0: {}
+  reselect@5.4.0: {}
 
   resolve-pkg-maps@1.0.0: {}
 
@@ -6466,9 +6466,9 @@ snapshots:
 
   unicode-property-aliases-ecmascript@2.2.0: {}
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -6490,7 +6490,7 @@ snapshots:
 
   vscode-languageclient@12.0.0:
     dependencies:
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       semver: 7.8.6
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
