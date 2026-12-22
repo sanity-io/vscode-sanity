@@ -1,5 +1,11 @@
 # vscode-sanity
 
+## 0.10.8
+
+### Patch Changes
+
+- [#148](https://github.com/sanity-io/vscode-sanity/pull/148) [`3cf5cf6`](https://github.com/sanity-io/vscode-sanity/commit/3cf5cf6e376854b474d555e01e89fbc06eba3cef) Thanks [@stipsan](https://github.com/stipsan)! - Updates the dependencies bundled into the extension. GROQ linting and formatting use `@sanity-labs/groq-wasm` 1.3.3 (`@sanity-labs/groq-lsp` 1.4.9), which updates the Rust crates it is built from, and the language client uses `minimatch` 11.0.20. There are no intended changes to hovers, diagnostics or formatting.
+
 ## 0.10.7
 
 ### Patch Changes
