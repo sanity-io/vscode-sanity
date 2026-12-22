@@ -6,6 +6,7 @@ import {
   mkdirSync,
   readFileSync,
   rmSync,
+  symlinkSync,
   writeFileSync,
 } from 'node:fs'
 import {get} from 'node:https'
@@ -19,7 +20,7 @@ import {
 
 const root = path.resolve(__dirname, '../..')
 const cacheDir = path.join(root, '.vscode-test')
-const NATIVE_PREVIEW = {id: 'TypeScriptTeam.native-preview', version: '1.0.2'}
+const NATIVE_PREVIEW = {id: 'TypeScriptTeam.native-preview', version: '1.1.0'}
 
 function download(url: string, file: string): Promise<void> {
   return new Promise((resolve, reject) => {
@@ -39,7 +40,7 @@ function download(url: string, file: string): Promise<void> {
 
 /**
  * Installs the TypeScript 7 (tsgo) extension, points it at the TypeScript 7.1 devDependency, and
- * copies the `.groq` fixture project next to `node_modules` so the content mapper resolves.
+ * copies the `.groq` fixture project out of `fixtures`, with `node_modules` linked into it.
  */
 async function prepareTsgo(vscodeExecutablePath: string) {
   const [, publisher, name] = /^(.+)\.(.+)$/.exec(NATIVE_PREVIEW.id) ?? []
@@ -92,6 +93,8 @@ async function prepareTsgo(vscodeExecutablePath: string) {
   const project = path.join(cacheDir, 'hover-project')
   rmSync(project, {recursive: true, force: true})
   cpSync(path.join(root, 'fixtures', 'hover-project'), project, {recursive: true})
+  // TypeScript 7.1 only runs content mappers in the editor when they are inside the workspace folder.
+  symlinkSync(path.join(root, 'node_modules'), path.join(project, 'node_modules'), 'junction')
   return {extensionsDir, userDataDir, project}
 }
 
