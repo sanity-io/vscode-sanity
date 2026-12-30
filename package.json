@@ -231,7 +231,7 @@
     ]
   },
   "dependencies": {
-    "@sanity-labs/groq-wasm": "^1.3.3",
+    "@sanity-labs/groq-wasm": "^1.3.5",
     "@sanity/client": "^8.18.0",
     "@sanity/textmate-groq": "^1.1.2",
     "dotenv-expand": "^13.0.0",
@@ -250,7 +250,7 @@
     "@changesets/cli": "^3.2.0",
     "@cloudflare/oxlint-config": "^0.4.0",
     "@sanity-labs/groq-content-mapper": "^0.10.3",
-    "@sanity-labs/groq-lsp": "^1.4.9",
+    "@sanity-labs/groq-lsp": "^1.4.11",
     "@sanity-labs/lint-core": "^1.0.5",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.12",

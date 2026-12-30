@@ -186,7 +186,7 @@ importers:
   .:
     dependencies:
       '@sanity-labs/groq-wasm':
-        specifier: ^1.3.3
+        specifier: ^1.3.5
         version: 1.3.5
       '@sanity/client':
         specifier: ^8.18.0
@@ -238,8 +238,8 @@ importers:
         specifier: ^0.10.3
         version: 0.10.3(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/groq-lsp':
-        specifier: ^1.4.9
-        version: 1.4.9(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
+        specifier: ^1.4.11
+        version: 1.4.11(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@sanity-labs/lint-core':
         specifier: ^1.0.5
         version: 1.0.5
@@ -1633,19 +1633,15 @@ packages:
     resolution: {integrity: sha512-+KDA9IzTcSsuumdwOBBS/QqPBaQEH4DcXFAHQrl6E4i5O2MnA9W5z2N/GIgMp1CmtyxtyGJ9mQV0shhhxb88yg==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@sanity-labs/groq-lint@1.4.3':
-    resolution: {integrity: sha512-/+HONx5N3mTHG2ggjKgdRmjpe5gboF62VOSdJ1RbcWDJR4dJjWY7N7o7+unlxfK7+TAC3iiDWjcoufp2es6BnQ==}
+  '@sanity-labs/groq-lint@1.4.5':
+    resolution: {integrity: sha512-4OVecENiuct/heH8qgmkQYbMJfRdps9sk20BdkdQnGlZmtLPHbgnf+BBuGEA30aKNzzorX4ZcRxQpfEEi/yJfQ==}
     engines: {node: '>=22.3.0'}
     hasBin: true
 
-  '@sanity-labs/groq-lsp@1.4.9':
-    resolution: {integrity: sha512-JZ83dwlW9tY2+SHZlXQ6bwj6gz7IkXyuIVfEmgH9lvATjJa8A9T5pEkslAgUYHCwFen3GGvy+ldPhAx5HCbaPw==}
+  '@sanity-labs/groq-lsp@1.4.11':
+    resolution: {integrity: sha512-EKaTNosEA1XBF5OW/JFDDKrzqDmArUAcx76E0IJLER86wmjtCeA8XSpTmpcwixHaEvxGZQj+7lbpOGGfKXKW0Q==}
     engines: {node: '>=22.3.0'}
     hasBin: true
-
-  '@sanity-labs/groq-wasm@1.3.3':
-    resolution: {integrity: sha512-tabIvT9NTdDIPqdR8WdNVxsT0Q3VDdBh0fMDz0ntajXsUgPILxUyIhBfx+uJ5BYqsn4y2MXcACHKi61v9ZKFcQ==}
-    engines: {node: '>=22.3.0'}
 
   '@sanity-labs/groq-wasm@1.3.5':
     resolution: {integrity: sha512-dZUUW1Dijej+OMWHlfJAbBH8qY6svC6HBOWWPYX4T/mFhmwlTieRW4bvzFXw6mBfWLLoiP3sx7jBqM1s+XflxA==}
@@ -4776,9 +4772,9 @@ snapshots:
       - supports-color
       - typescript
 
-  '@sanity-labs/groq-lint@1.4.3(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
+  '@sanity-labs/groq-lint@1.4.5(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@sanity-labs/groq-wasm': 1.3.3
+      '@sanity-labs/groq-wasm': 1.3.5
       '@sanity-labs/lint-core': 1.0.5
       '@sanity/codegen': 8.3.6(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       groq-js: 2.0.4
@@ -4789,10 +4785,10 @@ snapshots:
       - typescript
       - vitest
 
-  '@sanity-labs/groq-lsp@1.4.9(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
+  '@sanity-labs/groq-lsp@1.4.11(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
-      '@sanity-labs/groq-lint': 1.4.3(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
-      '@sanity-labs/groq-wasm': 1.3.3
+      '@sanity-labs/groq-lint': 1.4.5(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
+      '@sanity-labs/groq-wasm': 1.3.5
       '@sanity-labs/lint-core': 1.0.5
       get-tsconfig: 4.14.8
       groq-js: 2.0.4
@@ -4806,8 +4802,6 @@ snapshots:
       - supports-color
       - typescript
       - vitest
-
-  '@sanity-labs/groq-wasm@1.3.3': {}
 
   '@sanity-labs/groq-wasm@1.3.5': {}
 
