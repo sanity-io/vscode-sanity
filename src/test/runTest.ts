@@ -183,7 +183,6 @@ async function main() {
 }
 
 main().catch((error: unknown) => {
-  // oxlint-disable-next-line no-console -- the integration runner has no other logger
   console.error(error)
   process.exit(1)
 })
