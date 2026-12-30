@@ -1,5 +1,11 @@
 # vscode-sanity
 
+## 0.10.9
+
+### Patch Changes
+
+- [#153](https://github.com/sanity-io/vscode-sanity/pull/153) [`453f424`](https://github.com/sanity-io/vscode-sanity/commit/453f42483e22aff3176362ae61ef579f1e07546b) Thanks [@apps/renovate](https://github.com/apps/renovate)! - Updates the dependencies bundled into the extension and the tools it is built with, and drops the deprecated `osenv` package. There are no intended changes to hovers, diagnostics or formatting.
+
 ## 0.10.8
 
 ### Patch Changes
