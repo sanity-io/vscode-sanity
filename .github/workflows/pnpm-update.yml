@@ -67,14 +67,16 @@ jobs:
           ALLOW_IMMATURE: ${{ github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true }}
         run: |
           # Same-repository PRs only: a fork can have a branch of the same name.
-          pr_number="$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository \
-            --jq '[.[] | select(.isCrossRepository == false)][0].number // empty')"
-          if [ -z "$pr_number" ]; then
+          pr="$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository,autoMergeRequest \
+            --jq '[.[] | select(.isCrossRepository == false)][0] | select(. != null) | [.number, (.autoMergeRequest != null)] | @tsv')"
+          if [ -z "$pr" ]; then
             echo "No open update pull request."
             exit 0
           fi
+          read -r pr_number armed <<< "$pr"
           if [ "$ALLOW_IMMATURE" = true ]; then
-            gh pr merge --disable-auto "$pr_number"
-          else
+            [ "$armed" = true ] && gh pr merge --disable-auto "$pr_number"
+          elif [ "$armed" = false ]; then
             gh pr merge --squash --auto "$pr_number"
           fi
+          exit 0
