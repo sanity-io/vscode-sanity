@@ -1,0 +1,45 @@
+name: pnpm update
+
+on:
+  schedule:
+    - cron: '0 5 * * 1-5' # weekdays at 05:00 UTC, 06:00 in Oslo during winter
+  workflow_dispatch:
+
+permissions:
+  contents: read # for checkout
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'sanity-io/vscode-sanity'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ vars.ECOSPARK_CLIENT_ID }}
+          private-key: ${{ secrets.ECOSPARK_APP_PRIVATE_KEY }}
+          permission-contents: write # to push the update branch
+          permission-pull-requests: write # to open the pull request
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          cache: pnpm
+          node-version: 26.15.1
+      - uses: pnpm/update@5bd0720faaf9d3a74c4f8363b069a602a532ac4b # v0.1.1
+        with:
+          # The app token, unlike GITHUB_TOKEN, makes CI run on the pull request.
+          token: ${{ steps.app-token.outputs.token }}
+          update-deps: ranges
+          changesets: true
+          commit-message: 'chore(deps): update dependencies (pnpm update)'
+          pr-title: 'chore(deps): update dependencies (pnpm update)'
+          # oxlint exits non-zero when violations it cannot fix remain. Open the pull request anyway,
+          # so that CI reports them there.
+          post-update: pnpm exec oxlint --fix || true
