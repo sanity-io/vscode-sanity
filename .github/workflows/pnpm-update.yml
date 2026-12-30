@@ -58,19 +58,23 @@ jobs:
           post-update: pnpm exec oxlint --fix || true
       # pnpm/update declares no outputs, so find the pull request by its head branch. It is the
       # action's default branch, which is force-pushed on every run. A manual run that opted into
-      # immature versions is left for a human to enable auto-merge on after reviewing the exclusions.
-      - name: Enable automerge on Pull Request
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true) }}
+      # immature versions disarms auto-merge instead, so a human reviews the exclusions first.
+      - name: Set automerge on Pull Request
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           GH_REPO: ${{ github.repository }}
           BRANCH: chore/update-dependencies
+          ALLOW_IMMATURE: ${{ github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true }}
         run: |
           # Same-repository PRs only: a fork can have a branch of the same name.
-          pr_number="$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository,autoMergeRequest \
-            --jq '[.[] | select(.isCrossRepository == false and .autoMergeRequest == null)][0].number // empty')"
+          pr_number="$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository \
+            --jq '[.[] | select(.isCrossRepository == false)][0].number // empty')"
           if [ -z "$pr_number" ]; then
-            echo "No open update pull request that still needs auto-merge."
+            echo "No open update pull request."
             exit 0
           fi
-          gh pr merge --squash --auto "$pr_number"
+          if [ "$ALLOW_IMMATURE" = true ]; then
+            gh pr merge --disable-auto "$pr_number"
+          else
+            gh pr merge --squash --auto "$pr_number"
+          fi
