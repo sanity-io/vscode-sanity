@@ -2,7 +2,6 @@ import vscode from 'vscode'
 import path from 'node:path'
 import os from 'node:os'
 import {promises as fs} from 'node:fs'
-import osenv from 'osenv'
 import {xdgConfig} from 'xdg-basedir'
 
 export interface Config {
@@ -67,8 +66,14 @@ function parseJson(content: string): ParsedJson | false {
   }
 }
 
+function getUserName(): string | undefined {
+  return process.platform === 'win32'
+    ? `${process.env.USERDOMAIN}\\${process.env.USERNAME}`
+    : process.env.USER
+}
+
 function getGlobalConfigLocation() {
-  const user = (osenv.user() || 'user').replaceAll('\\', '')
+  const user = (getUserName() || 'user').replaceAll('\\', '')
   const configDir = xdgConfig || path.join(os.tmpdir(), user, '.config')
   return path.join(configDir, 'sanity', 'config.json')
 }

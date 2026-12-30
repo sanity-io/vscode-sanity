@@ -238,7 +238,6 @@
     "get-tsconfig": "^4.14.8",
     "groq-js": "^2.0.4",
     "line-number": "^0.1.0",
-    "osenv": "^0.1.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-jason": "^1.1.2",
