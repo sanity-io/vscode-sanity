@@ -1,5 +1,11 @@
 # vscode-sanity
 
+## 0.10.10
+
+### Patch Changes
+
+- [#156](https://github.com/sanity-io/vscode-sanity/pull/156) [`108df55`](https://github.com/sanity-io/vscode-sanity/commit/108df559cfc607fc19e6aecedeb218604ff79f0b) Thanks [@cursoragent](https://github.com/cursoragent)! - Updates GROQ linting and formatting to `@sanity-labs/groq-wasm` 1.3.5 and `@sanity-labs/groq-lsp` 1.4.11, which update the Rust crates they are built from. There are no intended changes to hovers, diagnostics or formatting.
+
 ## 0.10.9
 
 ### Patch Changes
