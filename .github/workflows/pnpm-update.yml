@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: '0 5 * * 1-5' # weekdays at 05:00 UTC, 06:00 in Oslo during winter
   workflow_dispatch:
+    inputs:
+      allow-immature-versions:
+        description: >-
+          Let the update PR add minimumReleaseAgeExclude entries for required versions that are too
+          new. Any exclusions it adds need human review: the minimum release age gate protects
+          against supply-chain worm attacks.
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read # for checkout
@@ -33,6 +42,10 @@ jobs:
           cache: pnpm
           node-version: 26.15.1
       - uses: pnpm/update@5bd0720faaf9d3a74c4f8363b069a602a532ac4b # v0.1.1
+        env:
+          # Without an explicit minimumReleaseAge, pnpm 12 is non-strict by default, so set it
+          # explicitly: strict unless a manual run opts in.
+          PNPM_CONFIG_MINIMUM_RELEASE_AGE_STRICT: ${{ github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true && 'false' || 'true' }}
         with:
           # The app token, unlike GITHUB_TOKEN, makes CI run on the pull request.
           token: ${{ steps.app-token.outputs.token }}
@@ -43,3 +56,17 @@ jobs:
           # oxlint exits non-zero when violations it cannot fix remain. Open the pull request anyway,
           # so that CI reports them there.
           post-update: pnpm exec oxlint --fix || true
+      # pnpm/update declares no outputs, so find the pull request by its head branch. It is the
+      # action's default branch, which is force-pushed on every run.
+      - name: Enable automerge on Pull Request
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+          GH_REPO: ${{ github.repository }}
+          BRANCH: chore/update-dependencies
+        run: |
+          pr_number="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')"
+          if [ -z "$pr_number" ]; then
+            echo "No open update pull request."
+            exit 0
+          fi
+          gh pr merge --squash --auto "$pr_number"
