@@ -249,7 +249,7 @@
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
     "@cloudflare/oxlint-config": "^0.4.0",
-    "@sanity-labs/groq-content-mapper": "^0.10.3",
+    "@sanity-labs/groq-content-mapper": "^0.10.4",
     "@sanity-labs/groq-lsp": "^1.4.11",
     "@sanity-labs/lint-core": "^1.0.5",
     "@types/mocha": "^10.0.10",
